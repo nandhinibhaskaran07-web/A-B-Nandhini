@@ -1,0 +1,16 @@
+#include <stdio.h>
+void main()
+{
+    char student_name[]="Nandhini";
+    char roll_number[]="25G01A0502";
+    char college_name[]="SVPCET";
+    int age=18;
+    long int mobile_number=9876543211;
+    float marks=80;
+    printf("%s\n",&student_name);
+    printf("%s\n",&roll_number);
+    printf("%s\n",&college_name);
+    printf("%d\n",age);
+    printf("%1d\n",mobile_number);
+    printf("%f\n",marks);
+}
