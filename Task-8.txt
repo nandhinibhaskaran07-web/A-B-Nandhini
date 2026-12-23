@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+    int number;
+    scanf("%d",&number);
+    if(0<15){
+        printf("%d is a positive number",number);
+        
+    }
+    else{
+        printf("%d is a Negative number",number);
+    }
+
+    return 0;
+}
