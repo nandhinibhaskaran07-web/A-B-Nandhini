@@ -1,0 +1,11 @@
+#include <stdio.h>
+void printing(){
+    char i;
+    for(i='A';i<='Z';i++){
+        printf(" %c",i);
+    }
+}
+    int main(){
+    
+        printing();
+    }
