@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    int turn;
+    scanf("%d", &turn);
+    if(turn == 1){
+        printf("1");
+    
+    }else
+    {
+    printf("left turn:%d\n",( turn *2)-2);
+    printf("right turn:%d",(turn *2)-1);
+   }
+}
+
